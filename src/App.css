@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* App component -  main app wrapper */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background: #fef7f7;
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}

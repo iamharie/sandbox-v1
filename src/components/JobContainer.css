@@ -1,0 +1,87 @@
+.job-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.job-container-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.job-container-header h1 {
+  color: #333;
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.job-container-content {
+  display: flex;
+  gap: 30px;
+  height: calc(100vh - 200px);
+  min-height: 600px;
+}
+
+.job-list-section {
+  flex: 1;
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.job-detail-section {
+  flex: 1.5;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e9ecef;
+}
+
+.job-list-section h2,
+.job-detail-section h2 {
+  margin: 0 0 20px 0;
+  color: #495057;
+  font-size: 1.5rem;
+  font-weight: 500;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+}
+
+.no-selection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #6c757d;
+  font-size: 1.1rem;
+}
+
+.no-selection p {
+  margin: 0;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .job-container-content {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .job-list-section,
+  .job-detail-section {
+    flex: none;
+  }
+
+  .job-container {
+    padding: 10px;
+  }
+
+  .job-container-header h1 {
+    font-size: 2rem;
+  }
+}
